@@ -1,0 +1,47 @@
+{
+  "cookies": [
+    {
+      "name": "cf_clearance",
+      "value": "WwPaMSNG5DoPPGX6A3AuCPypObz8mWr.gY80r4i35BQ-1757398463-1.2.1.1-KBHwGAlQ7Opu0GXunTmEIYqV3HkHiCv9kz.01RyJ86GurtJt3W3KlAeR7_.nl6ChThEFmyFKiHKy24rK81PmfoIkLGk4T3okMBuTAzH9C_AfQBgoL_MVzdW_GSx_dN0JfUrS44FJa52a2zXlGPUyqxHQo823OtnBDWdujOa5l2BnpEPfMRGY7qtZhhH.ev2hAmtK_PAB2bbP44H09xpAeLMiMR05YcH9W.ndMkzbXww",
+      "domain": ".practicesoftwaretesting.com",
+      "path": "/",
+      "expires": 1788934463.835249,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://practicesoftwaretesting.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1565947828.1757398464",
+      "domain": ".practicesoftwaretesting.com",
+      "path": "/",
+      "expires": 1791958466.891541,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_0BJFXRKTYC",
+      "value": "GS2.1.s1757398464$o1$g1$t1757398466$j58$l0$h0",
+      "domain": ".practicesoftwaretesting.com",
+      "path": "/",
+      "expires": 1791958466.908038,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://practicesoftwaretesting.com",
+      "localStorage": [
+        {
+          "name": "auth-token",
+          "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3NTczOTg0NjYsImV4cCI6MTc1NzM5ODc2NiwibmJmIjoxNzU3Mzk4NDY2LCJqdGkiOiJCVkVVUFltWXJraWJFOWViIiwic3ViIjoiMDFLNFBHWVdWNkI2S1E2QkNONFI0WjhTOFoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.k6fA4ao3RwmGX2cK-Q39GyWXahDgeyU2-NAOT5aw4nA"
+        }
+      ]
+    }
+  ]
+}
